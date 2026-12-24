@@ -56,12 +56,12 @@ $$\begin{gather*}
 \end{gather*}$$
 
 ## Project
-This project is an attempt to do more hands-on work on black hole tidal response physics. The basic goal is to implement a numerical ODE solver in Python for the radial perturbative equations of the Schwarzschild and Kerr metrics in the Regge-Wheeler gauge. Once this is done, the results will be compared to that of a polytropic neutron star model, where Love numbers are nonzero. Throughout, the results will be compared against known results like the asymptotic behavior near the horizon & large radii, as a sanity check.
+This project is an attempt to do more hands-on work on black hole tidal response physics. The goal is to gain familiarity with black hole perturbation theory and Love numbers by building up a set of notes. The notes will arrive at the Love numbers from two different directions
 
-Todo:
-- Radial perturbation equation for Schwarzschild
-- Regge-Wheeler and Zerilli master variables
-- Comparison of potentials
+1. The Weyl tensor and Newman-Penrose formalism
+2. Effective Field Theory and Fierz-Pauli background metric
+
+With some related topics like Chandrasekhar duality, $D>4$ black holes, and polytropic neutron star models if I can manage.
 
 Resources:
 
